@@ -1,0 +1,11 @@
+feature,importance
+Average Packet Size,0.2234251816018235
+Destination Port,0.1504975851789868
+Total Length of Bwd Packets,0.1461628647282338
+Total Length of Fwd Packets,0.09661563654309217
+Total Fwd Packets,0.07096929086727534
+Flow Packets/s,0.0659397319625359
+Total Backward Packets,0.06104930924000774
+Flow Duration,0.05524313208022154
+PSH Flag Count,0.04565217571190189
+Flow Bytes/s,0.04472682322978838
